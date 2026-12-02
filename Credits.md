@@ -23,7 +23,7 @@ tree-01.png, tree-02.png
 
 ## https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf
 
-Soldier.glb (Mixamo), RobotExpressive.glb (Tomás Laulhé, Quaternius, CC0)
+Soldier.glb (Mixamo), Xbot.glb (Mixamo), RobotExpressive.glb (Tomás Laulhé, Quaternius, CC0)
 
 ## https://polyhaven.com (CC0, public domain)
 
@@ -84,3 +84,9 @@ the colour maps, scaled to 512 x 512.
 
 archipelago/bookmarks-layout.json: the force directed layout of the 118 public
 bookmarks of IslandedBrowser (examples/layout.json), for 10e_Archipelago.
+
+## https://static.makehumancommunity.org (MakeHuman, MPFB, CC0)
+
+people/woman.glb, people/man.glb, people/child.glb: bodies, skins, clothes and face
+shapes CC0; the Idle, Walk and Run clips come from Xbot.glb (Mixamo). Made by
+make reception-people in RobotIK (demos/Reception/people/make_people.py).
